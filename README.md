@@ -3,6 +3,10 @@
 ## Project Overview
 Smart Weather Forecast is a Django-based web application that allows users to check weather information for different cities. It provides a simple and user-friendly dashboard to view weather details.
 
+## Project Screenshot
+
+![Smart Weather Dashboard](screenshots/weather-dashboard.png)
+
 ## Features
 - Search weather information by city.
 - Display current weather conditions.
